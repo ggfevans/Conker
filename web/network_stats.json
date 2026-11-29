@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-11-28T05:52:19.038350+00:00",
+  "last_updated": "2026-11-29T05:00:45.625169+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
     "1": 13,
     "2": 18
   },
-  "avg_rarity": 28.12,
+  "avg_rarity": 27.8,
   "max_rarity": 58.33,
   "min_rarity": 10.0,
   "rarest_trait": {
-    "trait": "background",
-    "value": "mountains",
+    "trait": "body_color",
+    "value": "brown",
     "count": 1
   },
   "most_common_trait": {
@@ -22,9 +22,8 @@
   "trait_distribution": {
     "body_color": {
       "beige": 3,
-      "brown": 2,
+      "gray": 6,
       "tan": 5,
-      "gray": 5,
       "purple": 4,
       "copper": 2,
       "golden": 2,
@@ -33,7 +32,8 @@
       "genesis_gold": 1,
       "green": 1,
       "silver": 1,
-      "crystal": 1
+      "crystal": 1,
+      "brown": 1
     },
     "face_expression": {
       "divine": 2,
@@ -43,7 +43,7 @@
       "cool": 1,
       "excited": 2,
       "sleepy": 3,
-      "zen": 1,
+      "wise": 1,
       "legendary": 3,
       "cosmic": 1,
       "neutral": 4,
@@ -51,13 +51,13 @@
     },
     "accessory": {
       "headphones": 5,
-      "laser_eyes": 4,
+      "laser_eyes": 3,
       "crown": 2,
       "horns": 1,
       "jetpack": 3,
       "monocle": 5,
       "halo": 1,
-      "sunglasses": 2,
+      "sunglasses": 3,
       "bow": 1,
       "simple_hat": 2,
       "wings": 1,
@@ -96,9 +96,10 @@
       "none": 17,
       "shadow": 3,
       "glow": 2,
-      "godlike": 2,
+      "godlike": 1,
       "sparkles": 3,
       "energy": 3,
+      "transcendent": 1,
       "aura": 1
     }
   }
