@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-11-30T05:40:06.761712+00:00",
+  "last_updated": "2026-12-01T13:38:14.928314+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
     "1": 13,
     "2": 18
   },
-  "avg_rarity": 27.8,
+  "avg_rarity": 27.37,
   "max_rarity": 58.33,
   "min_rarity": 10.0,
   "rarest_trait": {
     "trait": "body_color",
-    "value": "brown",
+    "value": "crystal",
     "count": 1
   },
   "most_common_trait": {
@@ -22,8 +22,9 @@
   "trait_distribution": {
     "body_color": {
       "beige": 3,
-      "gray": 6,
+      "brown": 2,
       "tan": 5,
+      "gray": 5,
       "purple": 4,
       "copper": 2,
       "golden": 2,
@@ -32,18 +33,17 @@
       "genesis_gold": 1,
       "green": 1,
       "silver": 1,
-      "crystal": 1,
-      "brown": 1
+      "crystal": 1
     },
     "face_expression": {
       "divine": 2,
       "happy": 6,
-      "mischievous": 4,
+      "mischievous": 3,
       "curious": 2,
       "cool": 1,
       "excited": 2,
       "sleepy": 3,
-      "wise": 1,
+      "wise": 2,
       "legendary": 3,
       "cosmic": 1,
       "neutral": 4,
@@ -55,9 +55,9 @@
       "crown": 2,
       "horns": 1,
       "jetpack": 3,
-      "monocle": 4,
+      "monocle": 3,
       "halo": 1,
-      "sunglasses": 3,
+      "sunglasses": 4,
       "bow": 1,
       "simple_hat": 2,
       "wings": 1,
@@ -66,31 +66,30 @@
     },
     "pattern": {
       "spots": 5,
-      "swirls": 5,
+      "swirls": 4,
       "gradient": 3,
       "solid": 4,
       "diamonds": 3,
       "cosmic_dust": 1,
       "flames": 1,
+      "hearts": 3,
       "quantum": 1,
-      "hearts": 2,
       "stripes": 3,
       "stars": 2,
       "void": 1
     },
     "background": {
       "white": 9,
-      "dimension_rift": 2,
+      "aurora": 1,
       "green_grass": 4,
       "sunset": 5,
       "blue_sky": 3,
       "space": 1,
       "black_hole": 1,
-      "aurora": 1,
-      "beach": 2,
+      "dimension_rift": 1,
+      "beach": 3,
       "forest": 1,
-      "city": 1,
-      "mountains": 1
+      "city": 2
     },
     "special": {
       "none": 17,
