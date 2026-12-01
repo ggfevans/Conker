@@ -6340,6 +6340,23 @@
       },
       "story": "Your monkey evolved! Changes: background: aurora \u2192 beach",
       "svg_filename": "2026-11-30_06-10_monkey.svg"
+    },
+    {
+      "timestamp": "2026-12-01T14:17:13.099040",
+      "dna_hash": "b680d61236822cec",
+      "generation": 2,
+      "mutation_count": 190,
+      "rarity_score": 31.666666666666664,
+      "traits": {
+        "body_color": "golden",
+        "face_expression": "legendary",
+        "accessory": "monocle",
+        "pattern": "hearts",
+        "background": "beach",
+        "special": "none"
+      },
+      "story": "Your monkey evolved! Changes: accessory: sunglasses \u2192 monocle",
+      "svg_filename": "2026-12-01_14-17_monkey.svg"
     }
   ]
 }

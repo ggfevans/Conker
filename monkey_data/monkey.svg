@@ -62,7 +62,7 @@
 <ellipse cx="285" cy="145" rx="18" ry="22" fill="#FF9999"/>
 <ellipse cx="200" cy="200" rx="110" ry="115" fill="#FFD700" filter="url(#shadow)"/>
 <ellipse cx="180" cy="140" rx="50" ry="30" fill="#FFEC8B" opacity="0.3"/>
-<g clip-path="url(#head-clip)"><text x="130" y="130" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="254" y="258" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="238" y="246" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="222" y="234" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="206" y="222" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="190" y="210" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="174" y="198" font-size="16" fill="#FF69B4" opacity="0.4">♥</text></g>
+<g clip-path="url(#head-clip)"><text x="130" y="130" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="208" y="136" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="146" y="142" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="224" y="148" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="162" y="154" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="240" y="160" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="178" y="166" font-size="16" fill="#FF69B4" opacity="0.4">♥</text></g>
 <ellipse cx="200" cy="235" rx="70" ry="60" fill="#FFDAB9"/>
 <ellipse cx="200" cy="250" rx="55" ry="40" fill="#DEB887" opacity="0.3"/>
 <ellipse cx="162" cy="185" rx="22" ry="24" fill="#000" opacity="0.08"/>
@@ -80,7 +80,7 @@
             <ellipse cx="208" cy="230" rx="5" ry="7" fill="#5D2E0C"/>
         </g>
 <line x1="182" y1="260" x2="218" y2="260" stroke="#5D2E0C" stroke-width="2"/>
-<rect x="142" y="175" width="38" height="28" rx="4" fill="#000" opacity="0.85"/><rect x="220" y="175" width="38" height="28" rx="4" fill="#000" opacity="0.85"/><line x1="180" y1="189" x2="220" y2="189" stroke="#000" stroke-width="3"/><line x1="142" y1="189" x2="120" y2="180" stroke="#000" stroke-width="2"/><line x1="258" y1="189" x2="280" y2="180" stroke="#000" stroke-width="2"/>
+<circle cx="238" cy="185" r="22" fill="none" stroke="#DAA520" stroke-width="3"/><line x1="260" y1="185" x2="290" y2="240" stroke="#DAA520" stroke-width="2"/>
 
 <g transform="translate(325, 15)">
             <rect width="65" height="22" rx="4" fill="#A0A0A0" opacity="0.9"/>
