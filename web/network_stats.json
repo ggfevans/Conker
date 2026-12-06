@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T05:38:16.690919+00:00",
+  "last_updated": "2026-12-06T05:18:36.708777+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
@@ -64,9 +64,9 @@
       "laser_eyes": 2
     },
     "pattern": {
-      "spots": 5,
+      "spots": 6,
       "swirls": 4,
-      "gradient": 4,
+      "gradient": 3,
       "solid": 3,
       "diamonds": 4,
       "cosmic_dust": 1,
@@ -83,9 +83,8 @@
       "green_grass": 4,
       "sunset": 5,
       "blue_sky": 3,
-      "space": 1,
-      "black_hole": 1,
-      "dimension_rift": 1,
+      "volcano": 1,
+      "dimension_rift": 2,
       "beach": 3,
       "forest": 2,
       "city": 1
