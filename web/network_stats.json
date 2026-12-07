@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-06T05:18:36.708777+00:00",
+  "last_updated": "2026-12-07T05:42:47.392445+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
     "1": 13,
     "2": 18
   },
-  "avg_rarity": 26.99,
+  "avg_rarity": 26.94,
   "max_rarity": 58.33,
   "min_rarity": 10.0,
   "rarest_trait": {
@@ -17,7 +17,7 @@
   "most_common_trait": {
     "trait": "special",
     "value": "none",
-    "count": 17
+    "count": 18
   },
   "trait_distribution": {
     "body_color": {
@@ -51,10 +51,10 @@
     "accessory": {
       "headphones": 4,
       "sunglasses": 4,
-      "crown": 3,
+      "crown": 4,
       "horns": 1,
       "jetpack": 3,
-      "monocle": 5,
+      "monocle": 4,
       "halo": 1,
       "bow": 1,
       "simple_hat": 2,
@@ -90,14 +90,14 @@
       "city": 1
     },
     "special": {
-      "none": 17,
+      "none": 18,
       "shadow": 3,
       "glow": 3,
       "godlike": 1,
       "aura": 2,
       "transcendent": 1,
       "energy": 2,
-      "sparkles": 2
+      "sparkles": 1
     }
   }
 }
