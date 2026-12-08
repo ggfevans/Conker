@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T05:42:47.392445+00:00",
+  "last_updated": "2026-12-08T09:23:24.896153+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
@@ -51,10 +51,10 @@
     "accessory": {
       "headphones": 4,
       "sunglasses": 4,
-      "crown": 4,
+      "crown": 3,
       "horns": 1,
       "jetpack": 3,
-      "monocle": 4,
+      "monocle": 5,
       "halo": 1,
       "bow": 1,
       "simple_hat": 2,
@@ -65,10 +65,10 @@
     },
     "pattern": {
       "spots": 6,
-      "swirls": 4,
+      "swirls": 5,
       "gradient": 3,
       "solid": 3,
-      "diamonds": 4,
+      "diamonds": 3,
       "cosmic_dust": 1,
       "flames": 1,
       "quantum": 1,
