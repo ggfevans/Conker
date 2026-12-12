@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T13:10:52.885354+00:00",
+  "last_updated": "2026-12-12T13:18:03.632453+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
@@ -26,12 +26,13 @@
       "tan": 5,
       "gray": 5,
       "purple": 4,
-      "green": 3,
+      "green": 2,
       "golden": 1,
       "bronze": 3,
       "prismatic": 1,
       "genesis_gold": 1,
       "silver": 1,
+      "blue": 1,
       "brown": 1
     },
     "face_expression": {
@@ -64,17 +65,17 @@
       "laser_eyes": 2
     },
     "pattern": {
-      "spots": 7,
-      "swirls": 5,
+      "spots": 6,
+      "swirls": 4,
       "gradient": 3,
       "solid": 3,
       "diamonds": 3,
       "cosmic_dust": 1,
       "flames": 1,
+      "stars": 3,
       "quantum": 1,
       "hearts": 1,
-      "stripes": 3,
-      "stars": 2,
+      "stripes": 4,
       "void": 1
     },
     "background": {
