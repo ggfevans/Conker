@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T13:18:03.632453+00:00",
+  "last_updated": "2026-12-13T11:10:43.692103+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
@@ -39,13 +39,13 @@
       "divine": 2,
       "happy": 6,
       "mischievous": 3,
-      "curious": 2,
+      "curious": 3,
       "cool": 1,
       "excited": 3,
-      "sleepy": 3,
       "legendary": 3,
       "cosmic": 1,
       "neutral": 4,
+      "sleepy": 2,
       "enlightened": 2,
       "wise": 1
     },
@@ -95,9 +95,9 @@
       "shadow": 3,
       "glow": 2,
       "godlike": 1,
-      "aura": 3,
+      "aura": 2,
+      "energy": 3,
       "transcendent": 1,
-      "energy": 2,
       "sparkles": 1
     }
   }
