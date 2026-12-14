@@ -6561,6 +6561,23 @@
       },
       "story": "Your monkey rested today. No visible changes.",
       "svg_filename": "2026-12-13_11-41_monkey.svg"
+    },
+    {
+      "timestamp": "2026-12-14T12:27:16.958808",
+      "dna_hash": "6c781d213719c021",
+      "generation": 2,
+      "mutation_count": 195,
+      "rarity_score": 30.0,
+      "traits": {
+        "body_color": "golden",
+        "face_expression": "legendary",
+        "accessory": "monocle",
+        "pattern": "spots",
+        "background": "beach",
+        "special": "none"
+      },
+      "story": "Your monkey rested today. No visible changes.",
+      "svg_filename": "2026-12-14_12-27_monkey.svg"
     }
   ]
 }
