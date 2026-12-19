@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T03:35:47.404599+00:00",
+  "last_updated": "2026-12-19T03:30:55.768327+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
@@ -25,14 +25,12 @@
       "copper": 3,
       "tan": 5,
       "gray": 5,
-      "purple": 4,
+      "purple": 5,
       "green": 2,
-      "golden": 1,
+      "silver": 2,
       "bronze": 3,
       "prismatic": 1,
       "genesis_gold": 1,
-      "silver": 1,
-      "blue": 1,
       "brown": 1
     },
     "face_expression": {
@@ -40,8 +38,8 @@
       "happy": 6,
       "mischievous": 3,
       "curious": 3,
-      "cool": 2,
-      "excited": 3,
+      "cool": 1,
+      "excited": 4,
       "legendary": 3,
       "cosmic": 1,
       "neutral": 4,
