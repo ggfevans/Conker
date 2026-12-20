@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T03:30:55.768327+00:00",
+  "last_updated": "2026-12-20T03:12:02.507856+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
@@ -10,8 +10,8 @@
   "max_rarity": 58.33,
   "min_rarity": 10.0,
   "rarest_trait": {
-    "trait": "body_color",
-    "value": "brown",
+    "trait": "background",
+    "value": "city",
     "count": 1
   },
   "most_common_trait": {
@@ -23,15 +23,16 @@
     "body_color": {
       "beige": 3,
       "copper": 3,
-      "tan": 5,
+      "tan": 4,
       "gray": 5,
-      "purple": 5,
+      "purple": 4,
+      "pink": 1,
       "green": 2,
+      "brown": 2,
       "silver": 2,
       "bronze": 3,
       "prismatic": 1,
-      "genesis_gold": 1,
-      "brown": 1
+      "genesis_gold": 1
     },
     "face_expression": {
       "divine": 2,
@@ -49,10 +50,10 @@
     "accessory": {
       "headphones": 5,
       "sunglasses": 3,
-      "crown": 3,
+      "crown": 2,
       "horns": 1,
       "jetpack": 3,
-      "monocle": 5,
+      "monocle": 6,
       "halo": 1,
       "bow": 1,
       "simple_hat": 2,
