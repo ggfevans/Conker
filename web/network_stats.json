@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-20T03:12:02.507856+00:00",
+  "last_updated": "2026-12-21T03:34:29.071452+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
     "1": 13,
     "2": 18
   },
-  "avg_rarity": 27.04,
+  "avg_rarity": 27.26,
   "max_rarity": 58.33,
   "min_rarity": 10.0,
   "rarest_trait": {
@@ -22,12 +22,13 @@
   "trait_distribution": {
     "body_color": {
       "beige": 3,
-      "copper": 3,
+      "blue": 1,
       "tan": 4,
       "gray": 5,
-      "purple": 4,
+      "purple": 3,
+      "copper": 2,
       "pink": 1,
-      "green": 2,
+      "green": 3,
       "brown": 2,
       "silver": 2,
       "bronze": 3,
@@ -67,13 +68,13 @@
       "swirls": 4,
       "gradient": 3,
       "solid": 3,
-      "diamonds": 3,
+      "diamonds": 4,
       "cosmic_dust": 1,
       "flames": 1,
       "stars": 3,
       "quantum": 1,
       "hearts": 1,
-      "stripes": 4,
+      "stripes": 3,
       "void": 1
     },
     "background": {
