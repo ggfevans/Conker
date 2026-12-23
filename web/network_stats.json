@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T05:08:08.528072+00:00",
+  "last_updated": "2026-12-23T04:24:38.059951+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
@@ -73,16 +73,16 @@
       "flames": 1,
       "stripes": 4,
       "quantum": 1,
-      "hearts": 1,
-      "stars": 2,
+      "stars": 3,
       "void": 1
     },
     "background": {
       "white": 9,
-      "forest": 3,
+      "mountains": 1,
       "green_grass": 4,
       "sunset": 5,
       "blue_sky": 3,
+      "forest": 2,
       "heaven": 1,
       "dimension_rift": 1,
       "underwater": 1,
