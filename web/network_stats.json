@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T04:24:38.059951+00:00",
+  "last_updated": "2026-12-24T04:31:47.758015+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
@@ -10,8 +10,8 @@
   "max_rarity": 58.33,
   "min_rarity": 10.0,
   "rarest_trait": {
-    "trait": "background",
-    "value": "city",
+    "trait": "pattern",
+    "value": "hearts",
     "count": 1
   },
   "most_common_trait": {
@@ -50,11 +50,11 @@
     },
     "accessory": {
       "headphones": 5,
-      "sunglasses": 3,
+      "sunglasses": 4,
       "crown": 2,
       "horns": 1,
       "jetpack": 3,
-      "monocle": 6,
+      "monocle": 5,
       "halo": 1,
       "bow": 1,
       "simple_hat": 2,
@@ -68,13 +68,14 @@
       "swirls": 4,
       "gradient": 3,
       "solid": 3,
-      "diamonds": 4,
+      "diamonds": 3,
       "cosmic_dust": 1,
       "flames": 1,
       "stripes": 4,
-      "quantum": 1,
+      "aurora": 1,
       "stars": 3,
-      "void": 1
+      "void": 1,
+      "hearts": 1
     },
     "background": {
       "white": 9,
@@ -84,7 +85,7 @@
       "blue_sky": 3,
       "forest": 2,
       "heaven": 1,
-      "dimension_rift": 1,
+      "black_hole": 1,
       "underwater": 1,
       "beach": 3,
       "city": 1
