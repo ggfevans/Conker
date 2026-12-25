@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T04:31:47.758015+00:00",
+  "last_updated": "2026-12-25T04:11:08.693580+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
@@ -10,8 +10,8 @@
   "max_rarity": 58.33,
   "min_rarity": 10.0,
   "rarest_trait": {
-    "trait": "pattern",
-    "value": "hearts",
+    "trait": "background",
+    "value": "city",
     "count": 1
   },
   "most_common_trait": {
@@ -30,10 +30,10 @@
       "pink": 1,
       "green": 3,
       "brown": 2,
-      "silver": 2,
-      "bronze": 3,
+      "bronze": 4,
       "prismatic": 1,
-      "genesis_gold": 1
+      "genesis_gold": 1,
+      "silver": 1
     },
     "face_expression": {
       "divine": 2,
@@ -73,9 +73,9 @@
       "flames": 1,
       "stripes": 4,
       "aurora": 1,
-      "stars": 3,
-      "void": 1,
-      "hearts": 1
+      "hearts": 2,
+      "stars": 2,
+      "void": 1
     },
     "background": {
       "white": 9,
@@ -95,10 +95,11 @@
       "shadow": 3,
       "glow": 2,
       "godlike": 1,
-      "aura": 2,
+      "particles": 1,
       "energy": 3,
       "mythical": 1,
-      "sparkles": 1
+      "sparkles": 1,
+      "aura": 1
     }
   }
 }
