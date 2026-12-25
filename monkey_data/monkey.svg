@@ -50,21 +50,21 @@
     <clipPath id="head-clip"><ellipse cx="200" cy="200" rx="110" ry="115"/></clipPath>
 </defs>
 <rect width="400" height="400" fill="#006994"/>
-<circle cx="152" cy="88" r="4" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="304" cy="176" r="5" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="56" cy="264" r="6" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="208" cy="352" r="7" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="360" cy="40" r="8" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="112" cy="128" r="9" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="264" cy="216" r="10" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="16" cy="304" r="11" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="168" cy="392" r="4" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="320" cy="80" r="5" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="72" cy="168" r="6" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="224" cy="256" r="7" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="376" cy="344" r="8" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="128" cy="32" r="9" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="280" cy="120" r="10" fill="none" stroke="white" opacity="0.25"/>
+<circle cx="109" cy="171" r="4" fill="none" stroke="white" opacity="0.25"/>
+<circle cx="218" cy="342" r="5" fill="none" stroke="white" opacity="0.25"/>
+<circle cx="327" cy="113" r="6" fill="none" stroke="white" opacity="0.25"/>
+<circle cx="36" cy="284" r="7" fill="none" stroke="white" opacity="0.25"/>
+<circle cx="145" cy="55" r="8" fill="none" stroke="white" opacity="0.25"/>
+<circle cx="254" cy="226" r="9" fill="none" stroke="white" opacity="0.25"/>
+<circle cx="363" cy="397" r="10" fill="none" stroke="white" opacity="0.25"/>
+<circle cx="72" cy="168" r="11" fill="none" stroke="white" opacity="0.25"/>
+<circle cx="181" cy="339" r="4" fill="none" stroke="white" opacity="0.25"/>
+<circle cx="290" cy="110" r="5" fill="none" stroke="white" opacity="0.25"/>
+<circle cx="399" cy="281" r="6" fill="none" stroke="white" opacity="0.25"/>
+<circle cx="108" cy="52" r="7" fill="none" stroke="white" opacity="0.25"/>
+<circle cx="217" cy="223" r="8" fill="none" stroke="white" opacity="0.25"/>
+<circle cx="326" cy="394" r="9" fill="none" stroke="white" opacity="0.25"/>
+<circle cx="35" cy="165" r="10" fill="none" stroke="white" opacity="0.25"/>
 
 <ellipse cx="115" cy="140" rx="45" ry="50" fill="#CD7F32" filter="url(#shadow)"/>
 <ellipse cx="115" cy="140" rx="30" ry="35" fill="#FFB6C1"/>
@@ -74,7 +74,7 @@
 <ellipse cx="285" cy="145" rx="18" ry="22" fill="#FF9999"/>
 <ellipse cx="200" cy="200" rx="110" ry="115" fill="#CD7F32" filter="url(#shadow)"/>
 <ellipse cx="180" cy="140" rx="50" ry="30" fill="#DAA06D" opacity="0.3"/>
-<g clip-path="url(#head-clip)"><circle cx="110" cy="110" r="12" fill="#000" opacity="0.12"/><circle cx="142" cy="186" r="12" fill="#000" opacity="0.12"/><circle cx="174" cy="262" r="12" fill="#000" opacity="0.12"/><circle cx="206" cy="158" r="12" fill="#000" opacity="0.12"/><circle cx="238" cy="234" r="12" fill="#000" opacity="0.12"/><circle cx="270" cy="130" r="12" fill="#000" opacity="0.12"/><circle cx="122" cy="206" r="12" fill="#000" opacity="0.12"/><circle cx="154" cy="282" r="12" fill="#000" opacity="0.12"/><circle cx="186" cy="178" r="12" fill="#000" opacity="0.12"/><circle cx="218" cy="254" r="12" fill="#000" opacity="0.12"/></g>
+<g clip-path="url(#head-clip)"><rect x="90" y="100" width="220" height="12" fill="#000" opacity="0.08" transform="rotate(-15 200 200)"/><rect x="90" y="135" width="220" height="12" fill="#000" opacity="0.08" transform="rotate(-15 200 200)"/><rect x="90" y="170" width="220" height="12" fill="#000" opacity="0.08" transform="rotate(-15 200 200)"/><rect x="90" y="205" width="220" height="12" fill="#000" opacity="0.08" transform="rotate(-15 200 200)"/><rect x="90" y="240" width="220" height="12" fill="#000" opacity="0.08" transform="rotate(-15 200 200)"/><rect x="90" y="275" width="220" height="12" fill="#000" opacity="0.08" transform="rotate(-15 200 200)"/></g>
 <ellipse cx="200" cy="235" rx="70" ry="60" fill="#FFDAB9"/>
 <ellipse cx="200" cy="250" rx="55" ry="40" fill="#DEB887" opacity="0.3"/>
 <ellipse cx="162" cy="185" rx="22" ry="24" fill="#000" opacity="0.08"/>
