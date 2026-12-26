@@ -49,22 +49,7 @@
     </linearGradient>
     <clipPath id="head-clip"><ellipse cx="200" cy="200" rx="110" ry="115"/></clipPath>
 </defs>
-<rect width="400" height="400" fill="#006994"/>
-<circle cx="109" cy="171" r="4" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="218" cy="342" r="5" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="327" cy="113" r="6" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="36" cy="284" r="7" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="145" cy="55" r="8" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="254" cy="226" r="9" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="363" cy="397" r="10" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="72" cy="168" r="11" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="181" cy="339" r="4" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="290" cy="110" r="5" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="399" cy="281" r="6" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="108" cy="52" r="7" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="217" cy="223" r="8" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="326" cy="394" r="9" fill="none" stroke="white" opacity="0.25"/>
-<circle cx="35" cy="165" r="10" fill="none" stroke="white" opacity="0.25"/>
+<rect width="400" height="400" fill="url(#aurora-gradient)"/>
 
 <ellipse cx="115" cy="140" rx="45" ry="50" fill="#CD7F32" filter="url(#shadow)"/>
 <ellipse cx="115" cy="140" rx="30" ry="35" fill="#FFB6C1"/>
