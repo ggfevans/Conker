@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T04:08:57.988010+00:00",
+  "last_updated": "2026-12-27T03:51:28.389261+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
@@ -51,10 +51,10 @@
     "accessory": {
       "headphones": 5,
       "sunglasses": 4,
-      "crown": 2,
+      "crown": 3,
       "horns": 1,
       "jetpack": 3,
-      "monocle": 5,
+      "monocle": 4,
       "halo": 1,
       "bow": 1,
       "simple_hat": 2,
@@ -86,7 +86,7 @@
       "forest": 2,
       "heaven": 1,
       "black_hole": 1,
-      "underwater": 1,
+      "aurora": 1,
       "beach": 3,
       "city": 1
     },
