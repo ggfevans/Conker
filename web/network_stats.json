@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-27T03:51:28.389261+00:00",
+  "last_updated": "2026-12-28T04:16:09.864240+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
     "1": 13,
     "2": 18
   },
-  "avg_rarity": 27.04,
-  "max_rarity": 58.33,
+  "avg_rarity": 26.99,
+  "max_rarity": 56.67,
   "min_rarity": 10.0,
   "rarest_trait": {
-    "trait": "background",
-    "value": "city",
+    "trait": "pattern",
+    "value": "hearts",
     "count": 1
   },
   "most_common_trait": {
@@ -66,16 +66,16 @@
     "pattern": {
       "spots": 5,
       "swirls": 4,
-      "gradient": 3,
+      "gradient": 4,
       "solid": 3,
       "diamonds": 3,
       "cosmic_dust": 1,
       "flames": 1,
       "stripes": 5,
       "aurora": 1,
-      "hearts": 2,
       "stars": 2,
-      "void": 1
+      "void": 1,
+      "hearts": 1
     },
     "background": {
       "white": 9,
