@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T04:34:06.173939+00:00",
+  "last_updated": "2026-12-31T04:41:47.914438+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
@@ -41,16 +41,16 @@
       "curious": 3,
       "happy": 5,
       "cool": 1,
-      "legendary": 3,
+      "enlightened": 3,
+      "legendary": 2,
       "cosmic": 1,
       "neutral": 4,
-      "sleepy": 2,
-      "enlightened": 2
+      "sleepy": 2
     },
     "accessory": {
       "headphones": 5,
-      "sunglasses": 4,
-      "crown": 3,
+      "sunglasses": 3,
+      "crown": 4,
       "horns": 1,
       "jetpack": 3,
       "monocle": 4,
