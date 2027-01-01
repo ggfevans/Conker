@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T04:41:47.914438+00:00",
+  "last_updated": "2027-01-01T04:57:06.008561+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
@@ -10,8 +10,8 @@
   "max_rarity": 56.67,
   "min_rarity": 10.0,
   "rarest_trait": {
-    "trait": "pattern",
-    "value": "hearts",
+    "trait": "background",
+    "value": "city",
     "count": 1
   },
   "most_common_trait": {
@@ -64,7 +64,7 @@
     },
     "pattern": {
       "spots": 5,
-      "swirls": 4,
+      "swirls": 5,
       "gradient": 4,
       "solid": 3,
       "diamonds": 3,
@@ -73,8 +73,7 @@
       "stripes": 5,
       "aurora": 1,
       "stars": 2,
-      "void": 1,
-      "hearts": 1
+      "void": 1
     },
     "background": {
       "white": 9,
@@ -82,11 +81,11 @@
       "green_grass": 4,
       "sunset": 5,
       "blue_sky": 3,
-      "forest": 2,
+      "forest": 3,
       "heaven": 1,
-      "black_hole": 1,
+      "multiverse": 1,
       "aurora": 1,
-      "beach": 3,
+      "beach": 2,
       "city": 1
     },
     "special": {
