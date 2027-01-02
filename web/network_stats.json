@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T04:57:06.008561+00:00",
+  "last_updated": "2027-01-02T04:29:24.415145+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
@@ -36,9 +36,9 @@
     },
     "face_expression": {
       "divine": 2,
-      "excited": 5,
+      "excited": 6,
       "mischievous": 3,
-      "curious": 3,
+      "curious": 2,
       "happy": 5,
       "cool": 1,
       "enlightened": 3,
@@ -53,10 +53,10 @@
       "crown": 4,
       "horns": 1,
       "jetpack": 3,
-      "monocle": 4,
+      "monocle": 3,
       "halo": 1,
       "bow": 1,
-      "simple_hat": 2,
+      "simple_hat": 3,
       "wings": 1,
       "none": 2,
       "bandana": 2,
@@ -64,9 +64,10 @@
     },
     "pattern": {
       "spots": 5,
-      "swirls": 5,
+      "hearts": 1,
       "gradient": 4,
       "solid": 3,
+      "swirls": 4,
       "diamonds": 3,
       "cosmic_dust": 1,
       "flames": 1,
